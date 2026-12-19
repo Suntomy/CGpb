@@ -1,0 +1,9 @@
+{
+  "name": "global-pilgrim-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vercel dev", "deploy": "vercel --prod" },
+  "dependencies": { "@supabase/supabase-js": "^2.49.1" },
+  "devDependencies": { "vercel": "^41.6.2" }
+}
